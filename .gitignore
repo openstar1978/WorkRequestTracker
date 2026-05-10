@@ -1,0 +1,21 @@
+# Node
+node_modules
+dist
+
+# Visual Studio
+.vs
+bin
+obj
+
+# Logs
+*.log
+
+# Environment
+.env
+
+# Vite
+.vite
+
+# OS
+.DS_Store
+Thumbs.db
